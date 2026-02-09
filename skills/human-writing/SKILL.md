@@ -2,7 +2,7 @@
 name: human-writing
 description: Make AI writing feel human. Use when asked to "humanize", "make natural", "remove AI tells", "fix AI writing", or review text for authenticity.
 metadata:
-  author: guidelines-sh
+  author: heyimjames
   version: "1.0.0"
   argument-hint: <text-or-file>
 ---

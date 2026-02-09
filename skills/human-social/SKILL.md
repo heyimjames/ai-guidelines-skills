@@ -2,7 +2,7 @@
 name: human-social
 description: Write authentic social media posts. Use when asked to "write a tweet", "draft post", "LinkedIn post", "humanize social", or create content for any platform.
 metadata:
-  author: guidelines-sh
+  author: heyimjames
   version: "1.0.0"
   argument-hint: <platform> <topic>
 ---

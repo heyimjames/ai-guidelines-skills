@@ -6,9 +6,9 @@ Skills for making AI outputs feel more human. Install via [skills.sh](https://sk
 
 | Skill | Install | Description |
 |-------|---------|-------------|
-| human-writing | `npx skills add guidelines-sh/human-writing` | Humanize AI-generated text |
-| human-ui | `npx skills add guidelines-sh/human-ui` | Review UI for human design patterns |
-| human-social | `npx skills add guidelines-sh/human-social` | Write authentic social media posts |
+| human-writing | `npx skills add heyimjames/human-writing` | Humanize AI-generated text |
+| human-ui | `npx skills add heyimjames/human-ui` | Review UI for human design patterns |
+| human-social | `npx skills add heyimjames/human-social` | Write authentic social media posts |
 
 ## Source
 
@@ -20,7 +20,7 @@ After installing a skill, Claude Code will automatically use it when relevant. F
 
 ```bash
 # Install the writing skill
-npx skills add guidelines-sh/human-writing
+npx skills add heyimjames/human-writing
 
 # Then in Claude Code, just ask:
 # "humanize this paragraph"

@@ -2,7 +2,7 @@
 name: human-ui
 description: Review UI code for human design patterns. Use when asked to "review UI", "humanize interface", "audit design", "check accessibility", or "make UI feel crafted".
 metadata:
-  author: guidelines-sh
+  author: heyimjames
   version: "1.0.0"
   argument-hint: <file-or-pattern>
 ---
